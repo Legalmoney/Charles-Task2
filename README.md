@@ -9,9 +9,9 @@ Version Control is a system that tracks and manages changes to source code and o
 Git: A distributed version control system used to track and manage code changes locally while GitHub: A web-based platform that hosts Git repositories and provides collaboration features.
 
 ## List 3 other github alternatives?
-GitLab
-Gitbucket
-Gitea
+* GitLab
+* Gitbucket
+* Gitea
 
 ## Explain the difference between Git Fetch and Git Pull
 The Git Fetch command is used to fetch all changes from the remote repository to the local repository. It doesn't make any changes to the current working directory. It stores all the changes in a separate branch called the remote-tracking branch. git merge or git rebase command is used to merge these changes into our current working directory. While
